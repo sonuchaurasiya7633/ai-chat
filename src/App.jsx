@@ -106,7 +106,7 @@ const App = () => {
             darkMode ? "text-purple-400" : "text-indigo-700"
           }`}
         >
-          🤖 AI Chat
+          🤖 SONU-AI Chat
         </h1>
         <div className="flex items-center gap-3">
           <button
